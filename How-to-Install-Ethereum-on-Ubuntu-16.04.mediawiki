@@ -848,7 +848,7 @@ geth --networkid 123 --dev --datadir data1 --rpc --rpcaddr 192.168.1.15 --rpcpor
 # txpool
 # web3
 </pre>
-== 获得账户余额 ==
+== View MyBalance ==
 <pre>
 > web3.fromWei(eth.getBalance(eth.coinbase))
 7790
@@ -857,7 +857,7 @@ geth --networkid 123 --dev --datadir data1 --rpc --rpcaddr 192.168.1.15 --rpcpor
 > 
 </pre>
 
-== 加入 Ethereum 网络 ==
+== Join Ethereum Network ==
 * 链接该节点的第二个方法：
  首先，用geth命令打开命令行钱包，然后新建一个终端窗口，输入命令 geth attach。
  然后，在新窗口中输入命令行  
